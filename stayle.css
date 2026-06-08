@@ -1,0 +1,157 @@
+/* ==========================================================================
+   1. RESET & BASE STYLES
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f6f0; /* Warna latar belakang sage/cream pucat yang menenangkan */
+    font-family: 'Georgia', 'Times New Roman', serif; /* Font serif agar nyaman membaca teks panjang */
+    color: #2c3e50;
+    line-height: 1.8;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* ==========================================================================
+   2. LAYOUT CONTAINER
+   ========================================================================== */
+.article-container {
+    background-color: #ffffff;
+    max-width: 720px; /* Lebar ideal untuk kenyamanan membaca mata manusia */
+    width: 100%;
+    padding: 50px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* ==========================================================================
+   3. HEADER STYLES
+   ========================================================================== */
+.article-header {
+    margin-bottom: 40px;
+    border-bottom: 2px solid #eef2f3;
+    padding-bottom: 20px;
+}
+
+.category-tag {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #588157; /* Hijau sage tua */
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.article-title {
+    font-size: 2.5rem;
+    color: #1a252f;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.article-meta {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 0.9rem;
+    color: #7f8c8d;
+}
+
+/* ==========================================================================
+   4. CONTENT TYPOGRAPHY & ELEMENTS
+   ========================================================================== */
+.article-content p {
+    font-size: 1.15rem;
+    margin-bottom: 25px;
+    text-align: justify;
+}
+
+/* Paragraf pembuka dibuat sedikit lebih besar (Lead Paragraph) */
+.article-content .lead-paragraph {
+    font-size: 1.3rem;
+    color: #34495e;
+    line-height: 1.7;
+    font-weight: 500;
+}
+
+/* Desain untuk highlight kata 'safe space' */
+.article-content span {
+    background-color: #d8f3dc;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-weight: bold;
+    color: #1b4332;
+}
+
+/* ==========================================================================
+   5. INTERACTIVE & CALLOUT ELEMENTS
+   ========================================================================== */
+/* Blok Kutipan Musik, Drum, & Sketsa */
+.highlight-quote {
+    font-style: italic;
+    font-size: 1.25rem;
+    color: #4a5568;
+    border-left: 4px solid #588157;
+    padding-left: 20px;
+    margin: 35px 0;
+    line-height: 1.7;
+    background-color: #f8f9fa;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    border-radius: 0 8px 8px 0;
+}
+
+/* Kotak Peringatan untuk Orang Dewasa */
+.alert-box-warning {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 1.05rem;
+    background-color: #fff3cd; /* Warna kuning soft peringatan */
+    border-left: 4px solid #ffc107;
+    color: #664d03;
+    padding: 20px;
+    margin: 35px 0;
+    border-radius: 0 8px 8px 0;
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   6. FOOTER STYLES
+   ========================================================================== */
+.article-footer {
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px dashed #ced4da;
+    text-align: center;
+    font-style: italic;
+    color: #7f8c8d;
+}
+
+/* ==========================================================================
+   7. RESPONSIVE DESIGN (MOBILE FRIENDLY)
+   ========================================================================== */
+@media (max-width: 600px) {
+    body {
+        padding: 15px 10px;
+    }
+    
+    .article-container {
+        padding: 30px 20px;
+    }
+
+    .article-title {
+        font-size: 1.85rem;
+    }
+
+    .article-content p {
+        font-size: 1.05rem;
+    }
+    
+    .article-content .lead-paragraph {
+        font-size: 1.15rem;
+    }
+}
